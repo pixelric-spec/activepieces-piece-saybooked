@@ -1,6 +1,6 @@
 {
   "name": "activepieces-piece-saybooked",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Saybooked for Activepieces: check free times and book, move or cancel appointments on each client's own Google Calendar or Outlook, in the caller's words.",
   "keywords": ["activepieces", "activepieces-piece", "booking", "google-calendar", "outlook", "ai-receptionist", "voice-agent", "appointments"],
   "homepage": "https://saybooked.com",
