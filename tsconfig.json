@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target": "es2021", "module": "commonjs", "moduleResolution": "node", "declaration": true, "strict": true,
+    "noImplicitReturns": true, "esModuleInterop": true, "skipLibCheck": true, "outDir": "./dist", "rootDir": ".", "types": ["node"]
+  },
+  "include": ["src/**/*.ts"]
+}

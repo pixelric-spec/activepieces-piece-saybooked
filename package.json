@@ -1,0 +1,28 @@
+{
+  "name": "activepieces-piece-saybooked",
+  "version": "0.1.0",
+  "description": "Saybooked for Activepieces: check free times and book, move or cancel appointments on each client's own Google Calendar or Outlook, in the caller's words.",
+  "keywords": ["activepieces", "activepieces-piece", "booking", "google-calendar", "outlook", "ai-receptionist", "voice-agent", "appointments"],
+  "homepage": "https://saybooked.com",
+  "license": "MIT",
+  "author": "Saybooked <axel@saybooked.com>",
+  "repository": { "type": "git", "url": "git+https://github.com/pixelric-spec/activepieces-piece-saybooked.git" },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node test/live.js"
+  },
+  "dependencies": {
+    "@activepieces/pieces-common": "0.12.5",
+    "@activepieces/pieces-framework": "0.32.0",
+    "@activepieces/shared": "0.96.2",
+    "tslib": "2.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "typescript": "5.6.3"
+  },
+  "publishConfig": { "access": "public", "provenance": true }
+}
